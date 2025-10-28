@@ -19,3 +19,8 @@ variable "subnets" {
     description = "Listas de Subnets"
     type =  list(string)
 }
+
+variable "tags" {
+  description = "Tags del proyecto"
+  type = map(string)
+}

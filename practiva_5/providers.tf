@@ -11,5 +11,9 @@ terraform {
 
 # Aquí solo indicamos la región con la que vamos a trabajar
 provider "aws" {
-    region = "eu-west-1"  
+    region = "eu-west-1"
+    # Los tags que indiquemos aquí, se van a aplicar por defecto a todos los recuros que nosotros desplegemos
+    default_tags {
+      tags = var.tags
+    }
 }

@@ -2,7 +2,6 @@ resource "aws_vpc" "vpc_practica_terraform_euwest" {
   cidr_block = var.euwest_cidr
   tags = {
     Name = "VPC_PRACTICA_TERRAFORM"
-    env = "Dev"
   }
 }
 
@@ -13,7 +12,6 @@ resource "aws_subnet" "public_subnet" {
   map_public_ip_on_launch = true
   tags = {
     Name = "Public Subnet"
-    env = "Dev"
   }
 }
 
@@ -22,6 +20,5 @@ resource "aws_subnet" "private_subnet" {
   cidr_block = var.subnets[1]
     tags = {
     Name = "Private Subnet"
-    env = "Dev"
   }
 }
