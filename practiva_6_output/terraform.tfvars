@@ -11,3 +11,5 @@ tags = {
   "IAC"         = "Terraform"
   "IAC_Version" = "v1.13.4"
 }
+
+sg_ingress_cidr = "0.0.0.0/0"

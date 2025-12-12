@@ -1,8 +1,8 @@
 # Introducción de las varibles de entorno
 variable "euwest_cidr" {
-    description = "CIDR EUW-EST IRLANDA"
-    type = string
-    sensitive = false
+  description = "CIDR EUW-EST IRLANDA"
+  type        = string
+  sensitive   = false
 }
 
 /*variable "public_subnet" {
@@ -16,11 +16,16 @@ variable "private_subnet" {
 }*/
 
 variable "subnets" {
-    description = "Listas de Subnets"
-    type =  list(string)
+  description = "Listas de Subnets"
+  type        = list(string)
 }
 
 variable "tags" {
   description = "Tags del proyecto"
-  type = map(string)
+  type        = map(string)
+}
+
+variable "sg_ingress_cidr" {
+  description = "CIDR for ingress traffic"
+  type = string
 }
